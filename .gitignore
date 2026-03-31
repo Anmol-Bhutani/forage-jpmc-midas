@@ -33,3 +33,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### System files ###
+.DS_Store
+src/**/.DS_Store
+
+### Test outputs ###
+*.txt
